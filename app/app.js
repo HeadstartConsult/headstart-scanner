@@ -1,6 +1,6 @@
 /*!
  * Free Document Scanner
- * © Headstartconsult. All rights reserved.
+ * © Fanus van der Merwe. All rights reserved.
  * Everything below runs inside the visitor's browser. No image, page or PDF
  * is ever sent to a server, so Headstart Consult CC carries no per-use cost.
  */

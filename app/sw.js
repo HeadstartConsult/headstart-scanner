@@ -1,6 +1,6 @@
-/* © Headstartconsult. Offline cache for the Free Document Scanner.
+/* © Fanus van der Merwe. Offline cache for the Free Document Scanner.
    Caches only the app's own files. It never sees or stores the visitor's scans. */
-var CACHE = 'hs-scanner-v2';
+var CACHE = 'hs-scanner-v3';
 var FILES = ['./', 'index.html', 'app.js', 'privacy.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'logo-scan.png'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener('activate', function (e) {

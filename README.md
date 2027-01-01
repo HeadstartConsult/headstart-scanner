@@ -2,7 +2,7 @@
 
 A free, browser-based document scanner for www.headstartconsult.co.za. Visitors take or choose photos, the app finds the page edges, straightens and cleans the page, and saves several pages as one PDF. Everything runs in the visitor's browser. No server code, no accounts, no third-party scripts.
 
-© Headstartconsult. All rights reserved.
+© Fanus van der Merwe. All rights reserved.
 
 ## Repository layout
 
